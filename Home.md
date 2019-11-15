@@ -1,0 +1,2 @@
+Welcome to the visual-cryptography wiki!
+ In this project  a RGB image is taken. It is converted into black and white form. Then each pixel of the image is separated into 2 shares based on a random coin flip. When one sees the share, the initial image cannot be seen. However when the two shares are combined ,the initial image can be seen in the naked eye. 
